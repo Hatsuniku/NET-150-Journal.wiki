@@ -10,6 +10,8 @@ the ping command allows you to send packets to an Ip address/URL
 ![{6297DC29-9037-4B32-B206-5B495B4E1B3B}](https://github.com/user-attachments/assets/48f66898-f482-4a87-b3b5-213a6a2e5f86)
 ### pull up wire shark and look for the ethernet section and start a capture
 ![image](https://github.com/user-attachments/assets/6163f279-ff8f-4b3f-9ebe-63058ef25bcd)
+### the The workstations mac address is 
+![image](https://github.com/user-attachments/assets/95f21684-38e9-4565-8b99-79a77add87d5)
+ and the default gateway router is 
+![image](https://github.com/user-attachments/assets/9990e172-1dd6-4fa7-aa4b-38fcd7db03ac)
 
-find your default gateway and ping it 
-![image](https://github.com/user-attachments/assets/4443c098-ea87-46e6-a815-f91c9dec4549)
