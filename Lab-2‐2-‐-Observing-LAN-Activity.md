@@ -1,10 +1,14 @@
 In this lab I used wire shark to record ping commands on the command terminal.
-
+## Commands
 ### Ip config 
 this command shows network information such as the MAC address or ipv4
 ### Ping
 the ping command allows you to send packets to an Ip address/URL
-
+## Key words
+### NIC
+Network interface card
+### MAC address
+Media Access control
 ## Part 1 
 ### Pull up the command prompt and use the ipconfig /all command (make sure you are looking at the Ethernet adapter Ethernet section or the correct section for your device)
 ![{6297DC29-9037-4B32-B206-5B495B4E1B3B}](https://github.com/user-attachments/assets/48f66898-f482-4a87-b3b5-213a6a2e5f86)
@@ -17,4 +21,4 @@ the The workstations mac address is ![image](https://github.com/user-attachments
 ### Ping www.timeslive.co.za while taking a capture
 ![image](https://github.com/user-attachments/assets/7f8af6b4-8897-4a8c-be0f-22ce8229de8d)
 
-
+The Mac addresses for destination and source will be the same for both pings due to the first being your own MAC and the second being the connecting routers MAC
