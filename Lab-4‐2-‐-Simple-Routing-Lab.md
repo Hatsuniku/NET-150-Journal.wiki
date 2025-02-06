@@ -1,4 +1,4 @@
-
+this section of the lab is meant to be setting up three computers and a multi layer switch and them through ping
 pc0
 ![image](https://github.com/user-attachments/assets/4f3bc721-234f-4048-b867-cefbf8131b72)
 ![image](https://github.com/user-attachments/assets/28ceb0c0-e27d-45ab-9d51-4d7ef9547cf4)
@@ -20,5 +20,9 @@ Each port has to be given its own address
 ---
 pinging from pc0 to pc1 and pc2
 ![image](https://github.com/user-attachments/assets/a7cdb899-53a1-4c13-997b-04967ddb2e09)
+---
+clicking on the simulation tab in the bottom right corner can help you to edit the ipv4 filters for cisco packet tracer.
+in this lab it wants you to hit the show all/none button then edit filters and add in ICMP
+![image](https://github.com/user-attachments/assets/3eefe42b-f19e-4ae8-a9f5-15071f8bbeec)
 
 
