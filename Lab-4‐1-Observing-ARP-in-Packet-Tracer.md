@@ -25,5 +25,5 @@ DNS servers
 ### ping 
 the ping command pings a internet address listed after the command
 such as ping www.google.com
-### tracert
-can trace the number of jumps data has to do to make it to another location
+### arp
+ -a shows the arp table entries 
