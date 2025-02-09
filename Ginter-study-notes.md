@@ -22,7 +22,7 @@ all of us are connecting to a switch so we are on a star topology
 ---
 5.
 network interface cards are in the data link layer (NIC)
-AMC address if you didn't get the hint -ginter
+MAC address if you didn't get the hint -ginter
 ---
 6.
 Describe what ARP does on the LAN 
