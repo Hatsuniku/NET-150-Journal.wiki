@@ -3,8 +3,9 @@ this lab was for making a switch and computers connect and pinging them in the c
 
 
 ## Lab
-This lab starts off by making a switch and 4 computers then connecting the switch to the pc's
+This lab starts off by making a switch and 4 computers then connecting the switch to the pc's in the cisco network emulator 
 ![image](https://github.com/user-attachments/assets/f1a69b49-f008-46fd-9036-8e885405eb00)
+you can do this by looking at the bottom left finding the switch and pcs.
 ---
 once this is done you set the Ip addresses and subnet masks 
 then ping from pc0 to pc3
