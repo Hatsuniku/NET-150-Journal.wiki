@@ -24,5 +24,6 @@ pinging from pc0 to pc1 and pc2
 clicking on the simulation tab in the bottom right corner can help you to edit the ipv4 filters for cisco packet tracer.
 in this lab it wants you to hit the show all/none button then edit filters and add in ICMP
 ![image](https://github.com/user-attachments/assets/3eefe42b-f19e-4ae8-a9f5-15071f8bbeec)
+--- 
 
 
