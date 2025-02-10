@@ -28,3 +28,6 @@ in this lab it wants you to hit the show all/none button then edit filters and a
 this will show the packet going from pc0 to the multilayer switch to pc1 then leaving to multilayer switch then pc0
 ![image](https://github.com/user-attachments/assets/90e96ed6-d469-4dca-b1d6-21e02c07e571)
 
+
+
+
