@@ -7,6 +7,8 @@ this lab was for making a switch and computers connect and pinging them in the c
 ---
 ## Lab
 - This lab starts off by making a switch and 4 computers then connecting the switch to the pc's in the cisco network emulator 
+
+
 ![image](https://github.com/user-attachments/assets/f1a69b49-f008-46fd-9036-8e885405eb00)
 
 
@@ -34,3 +36,5 @@ the ping command pings a internet address listed after the command
 such as ping www.google.com
 ### `arp -a`
  shows the arp table entries 
+# troubleshooting 
+Don't forget the default gateway is in settings in the cisco thing while eth/0 holds the rest of the network settings like ip, or subnet mask
