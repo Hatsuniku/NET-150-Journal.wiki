@@ -7,3 +7,18 @@ the first part of the lab is to set up a router connecting two switches each wit
 MAKE SURE TO TURN ON PORT STATUS 
 do this by checking the box for each ethernet connection
 ![image](https://github.com/user-attachments/assets/93754fb2-7e3c-41ff-9e27-14774a317d18)
+--- 
+set the default gateways in the router on each of their respective connections
+![image](https://github.com/user-attachments/assets/a41a4a2a-bba6-4f06-833d-d226baf76583)
+
+then add in ipv4 addresses for both the server and laptop ( click on them and check the config settings then FastEthernet0)
+
+![image](https://github.com/user-attachments/assets/2876276b-8eb3-4130-a945-45f2a918cced)
+
+
+then set default gateway (in the global settings tabs on each devices)
+![image](https://github.com/user-attachments/assets/3f88840e-ad43-43f7-95f2-6a390b5636a3)
+---
+ping from the laptop to the server using the ip address (do not use the default gateway)
+
+![image](https://github.com/user-attachments/assets/69614bd6-3811-4792-8c3b-c3a04b5bc1cc)
