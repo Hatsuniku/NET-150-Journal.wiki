@@ -22,3 +22,13 @@ then set default gateway (in the global settings tabs on each devices)
 ping from the laptop to the server using the ip address (do not use the default gateway)
 
 ![image](https://github.com/user-attachments/assets/69614bd6-3811-4792-8c3b-c3a04b5bc1cc)
+--- 
+now use simulation mode (bottom right) then open the web browser on the the foster laptop then enter the ip address of the server
+![image](https://github.com/user-attachments/assets/21cf0963-a454-4ce3-a3cd-c216a5b7912b)
+and start the simulation until you see a HTTP packet with in and out layers
+![image](https://github.com/user-attachments/assets/7083bc64-3c8b-4358-82d5-c85a1b4ba001)
+---
+go back to the real time mode then save the vram on then turn off the router on physical mode 
+![image](https://github.com/user-attachments/assets/25300bc3-4554-4d68-9824-9eead8d6427d)
+if you did this correctly the router should still hold the ipv4 and subnet.
+
