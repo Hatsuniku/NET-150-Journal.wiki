@@ -1,7 +1,7 @@
 # Commands
 
 ## Ping 
-### hi this is what ping is about
+ hi this is what ping is about
 
 
 
