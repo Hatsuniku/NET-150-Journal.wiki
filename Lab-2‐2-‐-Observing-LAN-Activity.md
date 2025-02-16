@@ -22,3 +22,14 @@ the The workstations mac address is ![image](https://github.com/user-attachments
 ![image](https://github.com/user-attachments/assets/7f8af6b4-8897-4a8c-be0f-22ce8229de8d)
 
 The Mac addresses for destination and source will be the same for both pings due to the first being your own MAC and the second being the connecting routers MAC
+
+
+
+What is a MAC address and what are its components?
+A Mac address is a hexadecimal code for each individual physical device on a system
+How to get a MAC address.
+ you can find an Ip address using Ipconfig /all
+What is Wireshark and how to use it.
+Wire shark is a Packet sniffer. A packet sniffer can be used to traffic that goes out and in certain ports. this can s 
+How to find a protocol in Whireshark.
+you can find what protocol a packet has by looking in the protocol tab or typing it into the apply a display filter  
