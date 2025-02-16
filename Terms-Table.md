@@ -1,7 +1,7 @@
 # Commands
 
-### Ping 
-
+## Ping 
+###
 
 
 
