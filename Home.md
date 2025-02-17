@@ -1,9 +1,9 @@
 Welcome to the NET-150-Journal wiki!
 ---
-
+# [[Terms Table]]
 
 ---
-## Labs 
+# Labs 
 
  [[Lab 1‐1 Network Connectivity testing]]
 
