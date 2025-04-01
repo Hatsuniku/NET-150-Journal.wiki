@@ -7,7 +7,8 @@ Ip route 10.0.2.0 255.255.255.0 192.168.0.1
 Ip route 10.0.3.0 255.255.255.128 192.168.0.2
 Ip route 10.0.3.128 255.255.255.192 192.168.0.2
 Using Ip route commands in the routers and building a sub net table 
-![image](https://github.com/user-attachments/assets/d46c4c91-38a4-4fd6-b1e1-a7f6f6629bbb)
+![image](https://github.com/user-attachments/assets/a1399e53-34da-488b-a820-c82312f26f17)
+)
 And remember these rules when subnetting 
 Network address should always be even 
 Highest useable should be even 
