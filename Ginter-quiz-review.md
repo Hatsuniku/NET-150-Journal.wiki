@@ -42,4 +42,31 @@ shows successful pings and unsucessful (vlans dont interact)
 
 
 
+layer 4 fire walls block based on connection 
+layer 7 app firewalls blocks certain things in urls 
+reputation black lists on firewalls
+Palo alto is a firewall and intrustion detection system (must have good computer and router for this)
+VPN 
+encrypted wireless networks
+
+CIA TRIAD OF NETWORK SECURITY 
+Integrity of data 
+data 
+
+Denial-of-service attacks 
+DDOS 
+multiples systems in a coordinated attack against a target
+
+Resource exhaustion (EX: sending malformed ping packets)
+
+Amplification is one packet but make it larger with DNS resolvers
+
+Spoofing ip Attacks 
+
+NETWORK TIME PROTOCOLS 
+
+Upstream ddos blocker 
+
+jumping the network layer to go to user layer 
+
 
