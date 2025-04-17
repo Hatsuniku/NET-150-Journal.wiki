@@ -1,0 +1,1 @@
+https://mattcompton.dev/techjournals/resources/
